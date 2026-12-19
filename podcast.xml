@@ -1,13 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" 
-     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" 
-     xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
+    <atom:link href="https://albanvanuxem.com/podcast.xml" rel="self" type="application/rss+xml" />
     <title>Reconversion &amp; Réel — Alban Vanuxem</title>
-    <link>https://albanvanuxem.com</link>
+    <link>https://albanvanuxem.com/podcast/</link>
     <language>fr</language>
     <copyright>© 2026 Alban Vanuxem</copyright>
     <description>Le podcast de déconstruction de la bureaucratie tertiaire et du retour au travail manuel. Par Alban Vanuxem, ancien dirigeant international en Afrique devenu apprenti plombier-chauffagiste aux Compagnons du Devoir.</description>
+    <itunes:type>episodic</itunes:type>
     <itunes:subtitle>De l'Afrique aux chantiers : le podcast anti-bullshit sur la reconversion manuelle</itunes:subtitle>
     <itunes:author>Alban Vanuxem</itunes:author>
     <itunes:summary>Le podcast de déconstruction de la bureaucratie tertiaire et du retour au travail manuel. Par Alban Vanuxem, ancien dirigeant international en Afrique devenu apprenti plombier-chauffagiste aux Compagnons du Devoir.</itunes:summary>
@@ -15,7 +18,12 @@
       <itunes:name>Alban Vanuxem</itunes:name>
       <itunes:email>nanny-dial-sandy@duck.com</itunes:email>
     </itunes:owner>
-    <itunes:image href="https://albanvanuxem.com/assets/img/alban.jpg" />
+    <itunes:image href="https://albanvanuxem.com/audio/podcast-cover.jpg" />
+    <image>
+      <url>https://albanvanuxem.com/audio/podcast-cover.jpg</url>
+      <title>Reconversion &amp; Réel — Alban Vanuxem</title>
+      <link>https://albanvanuxem.com/podcast/</link>
+    </image>
     <itunes:category text="Business">
       <itunes:category text="Careers" />
     </itunes:category>

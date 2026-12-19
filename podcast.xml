@@ -23,6 +23,23 @@
     <itunes:explicit>no</itunes:explicit>
 
     <item>
+      <title>J'ai quitté le bureau pour travailler dehors en hiver (Bilan sans filtre)</title>
+      <itunes:title>J'ai quitté le bureau pour travailler dehors en hiver (Bilan sans filtre)</itunes:title>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>Alban Vanuxem</itunes:author>
+      <itunes:subtitle>En direct d'un toit en plein hiver : tirage au vide, sédentarité, IA face à l'inflation normative et vrai prix du terrain</itunes:subtitle>
+      <itunes:summary>Enregistré en direct sur un toit en plein hiver pendant un tirage au vide sur une installation de climatisation : pourquoi quitter un bureau chauffé pour affronter le froid, le vent et les chantiers ouverts aux quatre vents est un luxe biologique. Au programme : le syndrome de la fenêtre, l'IA qui écrase la paperasse et l'inflation normative, corrélation vs causalité sur la sédentarité, Homo sapiens (300 000 ans dehors vs 50 ans sur une chaise), la réalité brute de la première année d'apprentissage dans le froid, et pourquoi il faut arrêter de romantiser l'artisanat.</itunes:summary>
+      <description><![CDATA[Enregistré en direct sur un toit en plein hiver pendant un tirage au vide sur une installation de climatisation : pourquoi quitter un bureau chauffé pour affronter le froid, le vent et les chantiers ouverts aux quatre vents est un luxe biologique.<br/><br/>Au programme : le syndrome de la fenêtre, l'IA qui écrase la paperasse et l'inflation normative, corrélation vs causalité sur la sédentarité, Homo sapiens (300 000 ans dehors vs 50 ans sur une chaise), la réalité brute de la première année d'apprentissage dans le froid, et pourquoi il faut arrêter de romantiser l'artisanat.<br/><br/>Télécharger gratuitement Le Manifeste de l'Artisan Souverain : https://albanvanuxem.com/manifeste/<br/>Version vidéo sur YouTube : https://www.youtube.com/watch?v=yI4cKAFx5Ps]]></description>
+      <link>https://albanvanuxem.com/podcast/</link>
+      <guid isPermaLink="false">albanvanuxem-podcast-ep02</guid>
+      <pubDate>Sat, 19 Dec 2026 13:00:00 GMT</pubDate>
+      <enclosure url="https://albanvanuxem.com/audio/episode-02-travailler-dehors-hiver.mp3" length="8846445" type="audio/mpeg" />
+      <itunes:duration>09:13</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
       <title>Pourquoi j'ai quitté les bureaux : les 5 lois du retour au réel</title>
       <itunes:title>Pourquoi j'ai quitté les bureaux : les 5 lois du retour au réel</itunes:title>
       <itunes:episode>1</itunes:episode>
